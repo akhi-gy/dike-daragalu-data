@@ -1,0 +1,69 @@
+{
+  "last_updated": "2026-12-19T18:30:00+05:30",
+  "date_display_kn": "19 ಡಿಸೆಂಬರ್ 2026",
+  "date_display_en": "19 Dec 2026",
+  "unit_kn": "ಪ್ರತಿ ಕ್ವಿಂಟಲ್‌ಗೆ (₹)",
+  "unit_en": "Per Quintal (₹)",
+  "markets": [
+    {
+      "id": "shivamogga-apmc",
+      "source": "KRAMA",
+      "name_kn": "ಶಿವಮೊಗ್ಗ APMC",
+      "name_en": "Shivamogga APMC",
+      "district_kn": "ಶಿವಮೊಗ್ಗ",
+      "district_en": "Shivamogga",
+      "lat": 13.9299,
+      "lng": 75.5681,
+      "market_date": "2026-12-19",
+      "varieties": [
+        { "name_kn": "ರಾಶಿ", "name_en": "Rashi", "min": 46500, "max": 52800, "modal": 51200, "change": 200 },
+        { "name_kn": "ಸರಕು", "name_en": "Saraku", "min": 52000, "max": 68500, "modal": 61000, "change": 0 },
+        { "name_kn": "ಬೆಟ್ಟೆ", "name_en": "Bette", "min": 44000, "max": 50500, "modal": 48200, "change": -150 }
+      ]
+    },
+    {
+      "id": "mamcos-shivamogga",
+      "source": "MAMCOS",
+      "name_kn": "MAMCOS ಶಿವಮೊಗ್ಗ",
+      "name_en": "MAMCOS Shivamogga",
+      "district_kn": "ಶಿವಮೊಗ್ಗ",
+      "district_en": "Shivamogga",
+      "lat": 13.9325,
+      "lng": 75.5650,
+      "market_date": "2026-12-19",
+      "varieties": [
+        { "name_kn": "ರಾಶಿ", "name_en": "Rashi", "min": 47000, "max": 53200, "modal": 51500, "change": 300 },
+        { "name_kn": "ಗೊರಬಲು", "name_en": "Gorabalu", "min": 21000, "max": 32500, "modal": 28400, "change": 0 }
+      ]
+    },
+    {
+      "id": "sagara-apmc",
+      "source": "KRAMA",
+      "name_kn": "ಸಾಗರ APMC",
+      "name_en": "Sagara APMC",
+      "district_kn": "ಶಿವಮೊಗ್ಗ",
+      "district_en": "Shivamogga",
+      "lat": 14.1670,
+      "lng": 75.0403,
+      "market_date": "2026-12-19",
+      "varieties": [
+        { "name_kn": "ಕೆಂಪು ಗೋಟು", "name_en": "Kempu Gotu", "min": 28000, "max": 34500, "modal": 31800, "change": 100 },
+        { "name_kn": "ರಾಶಿ", "name_en": "Rashi", "min": 45800, "max": 51900, "modal": 50400, "change": 0 }
+      ]
+    },
+    {
+      "id": "channagiri-apmc",
+      "source": "KRAMA",
+      "name_kn": "ಚನ್ನಗಿರಿ APMC",
+      "name_en": "Channagiri APMC",
+      "district_kn": "ದಾವಣಗೆರೆ",
+      "district_en": "Davanagere",
+      "lat": 14.0226,
+      "lng": 75.9255,
+      "market_date": "2026-12-19",
+      "varieties": [
+        { "name_kn": "ರಾಶಿ", "name_en": "Rashi", "min": 47200, "max": 53600, "modal": 51900, "change": 250 }
+      ]
+    }
+  ]
+}
