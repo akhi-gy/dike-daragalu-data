@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-19T19:43:09+05:30",
-  "date_display_kn": "19 ಡಿಸೆಂಬರ್ 2026",
-  "date_display_en": "19 Dec 2026",
+  "last_updated": "2026-12-20T14:52:29+05:30",
+  "date_display_kn": "20 ಡಿಸೆಂಬರ್ 2026",
+  "date_display_en": "20 Dec 2026",
   "unit_kn": "ಪ್ರತಿ ಕ್ವಿಂಟಲ್‌ಗೆ (₹)",
   "unit_en": "Per Quintal (₹)",
   "markets": [
@@ -230,27 +230,6 @@
       ]
     },
     {
-      "id": "krama-gonikoppal",
-      "source": "KRAMA",
-      "name_kn": "Gonikoppal APMC",
-      "name_en": "Gonikoppal APMC",
-      "district_kn": "ಕರ್ನಾಟಕ",
-      "district_en": "Karnataka",
-      "lat": 14.5204,
-      "lng": 75.7224,
-      "market_date": "2026-12-17",
-      "varieties": [
-        {
-          "name_kn": "ARECANUT-HUSK",
-          "name_en": "ARECANUT-HUSK",
-          "min": 3500,
-          "max": 4000,
-          "modal": 3500,
-          "change": 0
-        }
-      ]
-    },
-    {
       "id": "krama-haliyala",
       "source": "KRAMA",
       "name_kn": "ಹಳಿಯಾಳ APMC",
@@ -280,7 +259,7 @@
       "district_en": "Karnataka",
       "lat": 14.5204,
       "lng": 75.7224,
-      "market_date": "2026-12-19",
+      "market_date": "2026-12-20",
       "varieties": [
         {
           "name_kn": "ಇತರೆ",
@@ -572,48 +551,6 @@
       ]
     },
     {
-      "id": "krama-madikeri",
-      "source": "KRAMA",
-      "name_kn": "Madikeri APMC",
-      "name_en": "Madikeri APMC",
-      "district_kn": "ಕರ್ನಾಟಕ",
-      "district_en": "Karnataka",
-      "lat": 14.5204,
-      "lng": 75.7224,
-      "market_date": "2026-12-17",
-      "varieties": [
-        {
-          "name_kn": "ARECANUT-HUSK",
-          "name_en": "ARECANUT-HUSK",
-          "min": 4500,
-          "max": 5000,
-          "modal": 5000,
-          "change": 0
-        }
-      ]
-    },
-    {
-      "id": "krama-mandya",
-      "source": "KRAMA",
-      "name_kn": "Mandya APMC",
-      "name_en": "Mandya APMC",
-      "district_kn": "ಕರ್ನಾಟಕ",
-      "district_en": "Karnataka",
-      "lat": 14.5204,
-      "lng": 75.7224,
-      "market_date": "2026-12-17",
-      "varieties": [
-        {
-          "name_kn": "ಇತರೆ",
-          "name_en": "Other",
-          "min": 10500,
-          "max": 10500,
-          "modal": 10500,
-          "change": 0
-        }
-      ]
-    },
-    {
       "id": "krama-mangaluru",
       "source": "KRAMA",
       "name_kn": "ಮಂಗಳೂರು APMC",
@@ -656,35 +593,6 @@
       ]
     },
     {
-      "id": "krama-periyapatna",
-      "source": "KRAMA",
-      "name_kn": "Periyapatna APMC",
-      "name_en": "Periyapatna APMC",
-      "district_kn": "ಕರ್ನಾಟಕ",
-      "district_en": "Karnataka",
-      "lat": 14.5204,
-      "lng": 75.7224,
-      "market_date": "2026-12-17",
-      "varieties": [
-        {
-          "name_kn": "Red",
-          "name_en": "Red",
-          "min": 21500,
-          "max": 21500,
-          "modal": 21500,
-          "change": 0
-        },
-        {
-          "name_kn": "ಸಿಪ್ಪೆ ಗೋಟು",
-          "name_en": "Sippegotu",
-          "min": 3140,
-          "max": 3140,
-          "modal": 3140,
-          "change": 0
-        }
-      ]
-    },
-    {
       "id": "krama-puttur",
       "source": "KRAMA",
       "name_kn": "ಪುತ್ತೂರು APMC",
@@ -717,88 +625,6 @@
           "min": 41500,
           "max": 53000,
           "modal": 47200,
-          "change": 0
-        }
-      ]
-    },
-    {
-      "id": "krama-rampura",
-      "source": "KRAMA",
-      "name_kn": "Rampura APMC",
-      "name_en": "Rampura APMC",
-      "district_kn": "ಕರ್ನಾಟಕ",
-      "district_en": "Karnataka",
-      "lat": 14.5204,
-      "lng": 75.7224,
-      "market_date": "2026-12-17",
-      "varieties": [
-        {
-          "name_kn": "ಇತರೆ",
-          "name_en": "Other",
-          "min": 40000,
-          "max": 40000,
-          "modal": 40000,
-          "change": 0
-        }
-      ]
-    },
-    {
-      "id": "krama-sagar",
-      "source": "KRAMA",
-      "name_kn": "ಸಾಗರ APMC",
-      "name_en": "Sagara APMC",
-      "district_kn": "ಶಿವಮೊಗ್ಗ",
-      "district_en": "Shivamogga",
-      "lat": 14.167,
-      "lng": 75.0403,
-      "market_date": "2026-12-17",
-      "varieties": [
-        {
-          "name_kn": "ಬಿಳೆ ಗೋಟು",
-          "name_en": "Bilegotu",
-          "min": 8099,
-          "max": 28600,
-          "modal": 24999,
-          "change": 0
-        },
-        {
-          "name_kn": "ಚಾಲಿ",
-          "name_en": "Chali",
-          "min": 26299,
-          "max": 36300,
-          "modal": 35699,
-          "change": 0
-        },
-        {
-          "name_kn": "ಕೋಕಾ",
-          "name_en": "Coca",
-          "min": 10786,
-          "max": 29109,
-          "modal": 25299,
-          "change": 0
-        },
-        {
-          "name_kn": "ಕೆಂಪು ಗೋಟು",
-          "name_en": "Kempugotu",
-          "min": 13129,
-          "max": 30699,
-          "modal": 29299,
-          "change": 0
-        },
-        {
-          "name_kn": "ರಾಶಿ",
-          "name_en": "Rashi",
-          "min": 28119,
-          "max": 43629,
-          "modal": 42599,
-          "change": 0
-        },
-        {
-          "name_kn": "ಸಿಪ್ಪೆ ಗೋಟು",
-          "name_en": "Sippegotu",
-          "min": 10600,
-          "max": 17399,
-          "modal": 16142,
           "change": 0
         }
       ]
@@ -1037,27 +863,6 @@
           "min": 18000,
           "max": 30000,
           "modal": 27000,
-          "change": 0
-        }
-      ]
-    },
-    {
-      "id": "krama-tarikere",
-      "source": "KRAMA",
-      "name_kn": "ತರೀಕೆರೆ APMC",
-      "name_en": "Tarikere APMC",
-      "district_kn": "ಚಿಕ್ಕಮಗಳೂರು",
-      "district_en": "Chikkamagaluru",
-      "lat": 13.7069,
-      "lng": 75.8124,
-      "market_date": "2026-12-17",
-      "varieties": [
-        {
-          "name_kn": "Pudi",
-          "name_en": "Pudi",
-          "min": 10000,
-          "max": 18000,
-          "modal": 11173,
           "change": 0
         }
       ]
