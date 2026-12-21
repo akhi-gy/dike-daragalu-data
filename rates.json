@@ -1,39 +1,10 @@
 {
-  "last_updated": "2026-12-20T19:22:25+05:30",
-  "date_display_kn": "20 ಡಿಸೆಂಬರ್ 2026",
-  "date_display_en": "20 Dec 2026",
+  "last_updated": "2026-12-21T17:10:17+05:30",
+  "date_display_kn": "21 ಡಿಸೆಂಬರ್ 2026",
+  "date_display_en": "21 Dec 2026",
   "unit_kn": "ಪ್ರತಿ ಕ್ವಿಂಟಲ್‌ಗೆ (₹)",
   "unit_en": "Per Quintal (₹)",
   "markets": [
-    {
-      "id": "krama-arakalgud",
-      "source": "KRAMA",
-      "name_kn": "Arakalgud APMC",
-      "name_en": "Arakalgud APMC",
-      "district_kn": "ಕರ್ನಾಟಕ",
-      "district_en": "Karnataka",
-      "lat": 14.5204,
-      "lng": 75.7224,
-      "market_date": "2026-12-18",
-      "varieties": [
-        {
-          "name_kn": "ಇತರೆ",
-          "name_en": "Other",
-          "min": 17000,
-          "max": 19000,
-          "modal": 19000,
-          "change": 0
-        },
-        {
-          "name_kn": "ಸಿಪ್ಪೆ ಗೋಟು",
-          "name_en": "Sippegotu",
-          "min": 10100,
-          "max": 11000,
-          "modal": 10100,
-          "change": 0
-        }
-      ]
-    },
     {
       "id": "krama-bantwala",
       "source": "KRAMA",
@@ -43,31 +14,31 @@
       "district_en": "Dakshina Kannada",
       "lat": 12.8906,
       "lng": 75.0357,
-      "market_date": "2026-12-19",
+      "market_date": "2026-12-21",
       "varieties": [
         {
           "name_kn": "ಕೋಕಾ",
           "name_en": "Coca",
           "min": 18000,
           "max": 30000,
-          "modal": 28900,
-          "change": 0
+          "modal": 29400,
+          "change": 500
         },
         {
           "name_kn": "ಹೊಸ ತಳಿ",
           "name_en": "New Variety",
           "min": 30000,
-          "max": 34500,
-          "modal": 32500,
-          "change": 0
+          "max": 34000,
+          "modal": 31900,
+          "change": -600
         },
         {
           "name_kn": "Old Variety",
           "name_en": "Old Variety",
-          "min": 34500,
+          "min": 34000,
           "max": 53000,
-          "modal": 38600,
-          "change": 0
+          "modal": 39300,
+          "change": 700
         }
       ]
     },
@@ -138,27 +109,6 @@
       ]
     },
     {
-      "id": "krama-byadgi",
-      "source": "KRAMA",
-      "name_kn": "ಬ್ಯಾಡಗಿ APMC",
-      "name_en": "Byadgi APMC",
-      "district_kn": "ಹಾವೇರಿ",
-      "district_en": "Haveri",
-      "lat": 14.6774,
-      "lng": 75.4892,
-      "market_date": "2026-12-18",
-      "varieties": [
-        {
-          "name_kn": "ಬೆಟ್ಟೆ",
-          "name_en": "Bette",
-          "min": 28000,
-          "max": 28000,
-          "modal": 28000,
-          "change": 0
-        }
-      ]
-    },
-    {
       "id": "krama-c-r-nagar",
       "source": "KRAMA",
       "name_kn": "ಚಾಮರಾಜನಗರ APMC",
@@ -167,23 +117,23 @@
       "district_en": "Chamarajanagar",
       "lat": 11.9261,
       "lng": 76.9437,
-      "market_date": "2026-12-18",
+      "market_date": "2026-12-21",
       "varieties": [
         {
           "name_kn": "ಇತರೆ",
           "name_en": "Other",
-          "min": 24400,
-          "max": 24700,
-          "modal": 24500,
-          "change": 0
+          "min": 20000,
+          "max": 20000,
+          "modal": 20000,
+          "change": -4500
         },
         {
           "name_kn": "ಸಿಪ್ಪೆ ಗೋಟು",
           "name_en": "Sippegotu",
-          "min": 11800,
-          "max": 11800,
-          "modal": 11800,
-          "change": 0
+          "min": 11000,
+          "max": 11000,
+          "modal": 11000,
+          "change": -800
         }
       ]
     },
@@ -217,14 +167,35 @@
       "district_en": "Davanagere",
       "lat": 14.4644,
       "lng": 75.9218,
-      "market_date": "2026-12-19",
+      "market_date": "2026-12-21",
       "varieties": [
         {
-          "name_kn": "ಚೂರು",
-          "name_en": "Churu",
-          "min": 8225,
-          "max": 8225,
-          "modal": 8225,
+          "name_kn": "ಸಿಪ್ಪೆ ಗೋಟು",
+          "name_en": "Sippegotu",
+          "min": 12000,
+          "max": 12000,
+          "modal": 12000,
+          "change": 0
+        }
+      ]
+    },
+    {
+      "id": "krama-gonikoppal",
+      "source": "KRAMA",
+      "name_kn": "Gonikoppal APMC",
+      "name_en": "Gonikoppal APMC",
+      "district_kn": "ಕರ್ನಾಟಕ",
+      "district_en": "Karnataka",
+      "lat": 14.5204,
+      "lng": 75.7224,
+      "market_date": "2026-12-21",
+      "varieties": [
+        {
+          "name_kn": "ARECANUT-HUSK",
+          "name_en": "ARECANUT-HUSK",
+          "min": 3500,
+          "max": 4100,
+          "modal": 4000,
           "change": 0
         }
       ]
@@ -280,65 +251,15 @@
       "district_en": "Chitradurga",
       "lat": 14.0419,
       "lng": 76.1835,
-      "market_date": "2026-12-19",
+      "market_date": "2026-12-21",
       "varieties": [
         {
           "name_kn": "ಇತರೆ",
           "name_en": "Other",
-          "min": 23833,
-          "max": 24000,
-          "modal": 23967,
-          "change": 0
-        },
-        {
-          "name_kn": "ರಾಶಿ",
-          "name_en": "Rashi",
-          "min": 41012,
-          "max": 45099,
-          "modal": 42616,
-          "change": 0
-        }
-      ]
-    },
-    {
-      "id": "krama-holenarasipur",
-      "source": "KRAMA",
-      "name_kn": "Holenarasipur APMC",
-      "name_en": "Holenarasipur APMC",
-      "district_kn": "ಕರ್ನಾಟಕ",
-      "district_en": "Karnataka",
-      "lat": 14.5204,
-      "lng": 75.7224,
-      "market_date": "2026-12-18",
-      "varieties": [
-        {
-          "name_kn": "ಇತರೆ",
-          "name_en": "Other",
-          "min": 26000,
-          "max": 26000,
-          "modal": 26000,
-          "change": 0
-        }
-      ]
-    },
-    {
-      "id": "krama-honnali",
-      "source": "KRAMA",
-      "name_kn": "ಹೊನ್ನಾಳಿ APMC",
-      "name_en": "Honnali APMC",
-      "district_kn": "ದಾವಣಗೆರೆ",
-      "district_en": "Davanagere",
-      "lat": 14.2423,
-      "lng": 75.6552,
-      "market_date": "2026-12-18",
-      "varieties": [
-        {
-          "name_kn": "ಇಡಿ",
-          "name_en": "EDI",
-          "min": 23000,
-          "max": 26660,
-          "modal": 24830,
-          "change": 0
+          "min": 21359,
+          "max": 26700,
+          "modal": 24668,
+          "change": 701
         }
       ]
     },
@@ -351,51 +272,43 @@
       "district_en": "Uttara Kannada",
       "lat": 14.2804,
       "lng": 74.4439,
-      "market_date": "2026-12-19",
+      "market_date": "2026-12-21",
       "varieties": [
         {
           "name_kn": "ಹಳೆ ಚಾಲಿ",
           "name_en": "Hale Chali",
-          "min": 40000,
-          "max": 42000,
-          "modal": 41000,
-          "change": 0
+          "min": 37000,
+          "max": 39000,
+          "modal": 38000,
+          "change": -3000
         },
         {
           "name_kn": "ಹೊಸ ಚಾಲಿ",
           "name_en": "Hosa Chali",
-          "min": 35000,
-          "max": 37000,
-          "modal": 36000,
-          "change": 0
+          "min": 32000,
+          "max": 34000,
+          "modal": 33000,
+          "change": -3000
         }
       ]
     },
     {
-      "id": "krama-hosanagar",
+      "id": "krama-huliyar",
       "source": "KRAMA",
-      "name_kn": "Hosanagar APMC",
-      "name_en": "Hosanagar APMC",
+      "name_kn": "Huliyar APMC",
+      "name_en": "Huliyar APMC",
       "district_kn": "ಕರ್ನಾಟಕ",
       "district_en": "Karnataka",
       "lat": 14.5204,
       "lng": 75.7224,
-      "market_date": "2026-12-18",
+      "market_date": "2026-12-20",
       "varieties": [
         {
-          "name_kn": "ಕೆಂಪು ಗೋಟು",
-          "name_en": "Kempugotu",
-          "min": 25309,
-          "max": 31409,
-          "modal": 28237,
-          "change": 0
-        },
-        {
-          "name_kn": "ರಾಶಿ",
-          "name_en": "Rashi",
-          "min": 35001,
-          "max": 45151,
-          "modal": 43528,
+          "name_kn": "Red",
+          "name_en": "Red",
+          "min": 24350,
+          "max": 25600,
+          "modal": 24528,
           "change": 0
         }
       ]
@@ -409,15 +322,15 @@
       "district_en": "Mysuru",
       "lat": 12.3037,
       "lng": 76.2896,
-      "market_date": "2026-12-18",
+      "market_date": "2026-12-21",
       "varieties": [
         {
           "name_kn": "ಹಸಿ ಅಡಿಕೆ",
           "name_en": "Raw",
-          "min": 25000,
-          "max": 25000,
-          "modal": 25000,
-          "change": 0
+          "min": 30000,
+          "max": 30000,
+          "modal": 30000,
+          "change": 5000
         }
       ]
     },
@@ -430,44 +343,15 @@
       "district_en": "Karnataka",
       "lat": 14.5204,
       "lng": 75.7224,
-      "market_date": "2026-12-19",
+      "market_date": "2026-12-20",
       "varieties": [
         {
           "name_kn": "ಸಿಪ್ಪೆ ಗೋಟು",
           "name_en": "Sippegotu",
           "min": 10000,
-          "max": 11000,
-          "modal": 10000,
-          "change": 0
-        }
-      ]
-    },
-    {
-      "id": "krama-karkala",
-      "source": "KRAMA",
-      "name_kn": "Karkala APMC",
-      "name_en": "Karkala APMC",
-      "district_kn": "ಕರ್ನಾಟಕ",
-      "district_en": "Karnataka",
-      "lat": 14.5204,
-      "lng": 75.7224,
-      "market_date": "2026-12-18",
-      "varieties": [
-        {
-          "name_kn": "ಹೊಸ ತಳಿ",
-          "name_en": "New Variety",
-          "min": 20000,
-          "max": 34500,
-          "modal": 30000,
-          "change": 0
-        },
-        {
-          "name_kn": "Old Variety",
-          "name_en": "Old Variety",
-          "min": 30000,
-          "max": 53000,
-          "modal": 40000,
-          "change": 0
+          "max": 11500,
+          "modal": 11500,
+          "change": 1500
         }
       ]
     },
@@ -480,23 +364,23 @@
       "district_en": "Chikkamagaluru",
       "lat": 13.5364,
       "lng": 75.3578,
-      "market_date": "2026-12-18",
+      "market_date": "2026-12-20",
       "varieties": [
         {
           "name_kn": "ಗೊರಬಲು",
           "name_en": "Gorabalu",
-          "min": 22000,
-          "max": 24800,
-          "modal": 24700,
-          "change": 0
+          "min": 27000,
+          "max": 27000,
+          "modal": 27000,
+          "change": 2300
         },
         {
           "name_kn": "ಸಿಪ್ಪೆ ಗೋಟು",
           "name_en": "Sippegotu",
-          "min": 10000,
-          "max": 10000,
-          "modal": 10000,
-          "change": 0
+          "min": 5000,
+          "max": 5000,
+          "modal": 5000,
+          "change": -5000
         }
       ]
     },
@@ -530,7 +414,7 @@
       "district_en": "Udupi",
       "lat": 13.6213,
       "lng": 74.69,
-      "market_date": "2026-12-19",
+      "market_date": "2026-12-21",
       "varieties": [
         {
           "name_kn": "ಹಳೆ ಚಾಲಿ",
@@ -544,50 +428,29 @@
           "name_kn": "ಹೊಸ ಚಾಲಿ",
           "name_en": "Hosa Chali",
           "min": 25000,
-          "max": 34500,
+          "max": 34000,
           "modal": 30000,
           "change": 0
         }
       ]
     },
     {
-      "id": "krama-mangaluru",
+      "id": "krama-periyapatna",
       "source": "KRAMA",
-      "name_kn": "ಮಂಗಳೂರು APMC",
-      "name_en": "Mangaluru APMC",
-      "district_kn": "ದಕ್ಷಿಣ ಕನ್ನಡ",
-      "district_en": "Dakshina Kannada",
-      "lat": 12.9141,
-      "lng": 74.856,
-      "market_date": "2026-12-18",
-      "varieties": [
-        {
-          "name_kn": "ಹೊಸ ತಳಿ",
-          "name_en": "New Variety",
-          "min": 20000,
-          "max": 34500,
-          "modal": 27300,
-          "change": 0
-        }
-      ]
-    },
-    {
-      "id": "krama-mysuru",
-      "source": "KRAMA",
-      "name_kn": "Mysuru APMC",
-      "name_en": "Mysuru APMC",
+      "name_kn": "Periyapatna APMC",
+      "name_en": "Periyapatna APMC",
       "district_kn": "ಕರ್ನಾಟಕ",
       "district_en": "Karnataka",
       "lat": 14.5204,
       "lng": 75.7224,
-      "market_date": "2026-12-18",
+      "market_date": "2026-12-21",
       "varieties": [
         {
-          "name_kn": "ಸಿಪ್ಪೆ ಗೋಟು",
-          "name_en": "Sippegotu",
-          "min": 10000,
-          "max": 10000,
-          "modal": 10000,
+          "name_kn": "Red",
+          "name_en": "Red",
+          "min": 21500,
+          "max": 21500,
+          "modal": 21500,
           "change": 0
         }
       ]
@@ -601,30 +464,83 @@
       "district_en": "Dakshina Kannada",
       "lat": 12.7687,
       "lng": 75.2071,
-      "market_date": "2026-12-19",
+      "market_date": "2026-12-21",
       "varieties": [
         {
           "name_kn": "ಕೋಕಾ",
           "name_en": "Coca",
           "min": 20000,
           "max": 28000,
-          "modal": 26900,
-          "change": 0
+          "modal": 27000,
+          "change": 100
         },
         {
           "name_kn": "ಹೊಸ ತಳಿ",
           "name_en": "New Variety",
           "min": 28000,
           "max": 34500,
-          "modal": 30000,
+          "modal": 29900,
+          "change": -100
+        }
+      ]
+    },
+    {
+      "id": "krama-sagar",
+      "source": "KRAMA",
+      "name_kn": "ಸಾಗರ APMC",
+      "name_en": "Sagara APMC",
+      "district_kn": "ಶಿವಮೊಗ್ಗ",
+      "district_en": "Shivamogga",
+      "lat": 14.167,
+      "lng": 75.0403,
+      "market_date": "2026-12-21",
+      "varieties": [
+        {
+          "name_kn": "ಬಿಳೆ ಗೋಟು",
+          "name_en": "Bilegotu",
+          "min": 15066,
+          "max": 25109,
+          "modal": 24666,
           "change": 0
         },
         {
-          "name_kn": "Old Variety",
-          "name_en": "Old Variety",
-          "min": 41500,
-          "max": 53000,
-          "modal": 47200,
+          "name_kn": "ಚಾಲಿ",
+          "name_en": "Chali",
+          "min": 23866,
+          "max": 36219,
+          "modal": 35399,
+          "change": 0
+        },
+        {
+          "name_kn": "ಕೋಕಾ",
+          "name_en": "Coca",
+          "min": 7299,
+          "max": 27599,
+          "modal": 26099,
+          "change": 0
+        },
+        {
+          "name_kn": "ಕೆಂಪು ಗೋಟು",
+          "name_en": "Kempugotu",
+          "min": 25319,
+          "max": 38499,
+          "modal": 30170,
+          "change": 0
+        },
+        {
+          "name_kn": "ರಾಶಿ",
+          "name_en": "Rashi",
+          "min": 28999,
+          "max": 43049,
+          "modal": 42699,
+          "change": 0
+        },
+        {
+          "name_kn": "ಸಿಪ್ಪೆ ಗೋಟು",
+          "name_en": "Sippegotu",
+          "min": 10099,
+          "max": 17600,
+          "modal": 16099,
           "change": 0
         }
       ]
@@ -638,14 +554,14 @@
       "district_en": "Shivamogga",
       "lat": 14.2673,
       "lng": 75.3582,
-      "market_date": "2026-12-19",
+      "market_date": "2026-12-21",
       "varieties": [
         {
-          "name_kn": "ರಾಶಿ",
-          "name_en": "Rashi",
-          "min": 36540,
-          "max": 42262,
-          "modal": 38898,
+          "name_kn": "ಚೂರು",
+          "name_en": "Churu",
+          "min": 20129,
+          "max": 25000,
+          "modal": 21732,
           "change": 0
         }
       ]
@@ -659,116 +575,15 @@
       "district_en": "Shivamogga",
       "lat": 13.9299,
       "lng": 75.5681,
-      "market_date": "2026-12-18",
+      "market_date": "2026-12-19",
       "varieties": [
-        {
-          "name_kn": "ಬೆಟ್ಟೆ",
-          "name_en": "Bette",
-          "min": 45224,
-          "max": 55909,
-          "modal": 52819,
-          "change": 0
-        },
-        {
-          "name_kn": "ಗೊರಬಲು",
-          "name_en": "Gorabalu",
-          "min": 20100,
-          "max": 36109,
-          "modal": 29079,
-          "change": 0
-        },
         {
           "name_kn": "ಇತರೆ",
           "name_en": "Other",
-          "min": 26500,
-          "max": 35981,
-          "modal": 26800,
-          "change": 0
-        },
-        {
-          "name_kn": "ರಾಶಿ",
-          "name_en": "Rashi",
-          "min": 38499,
-          "max": 46099,
-          "modal": 42589,
-          "change": 0
-        },
-        {
-          "name_kn": "ಸರಕು",
-          "name_en": "Saraku",
-          "min": 53800,
-          "max": 77010,
-          "modal": 76610,
-          "change": 0
-        }
-      ]
-    },
-    {
-      "id": "krama-siddapura",
-      "source": "KRAMA",
-      "name_kn": "ಸಿದ್ದಾಪುರ APMC",
-      "name_en": "Siddapura APMC",
-      "district_kn": "ಉತ್ತರ ಕನ್ನಡ",
-      "district_en": "Uttara Kannada",
-      "lat": 14.3418,
-      "lng": 74.895,
-      "market_date": "2026-12-18",
-      "varieties": [
-        {
-          "name_kn": "ಬಿಳೆ ಗೋಟು",
-          "name_en": "Bilegotu",
-          "min": 19699,
-          "max": 27689,
-          "modal": 24619,
-          "change": 0
-        },
-        {
-          "name_kn": "ಚಾಲಿ",
-          "name_en": "Chali",
-          "min": 31899,
-          "max": 39000,
-          "modal": 37899,
-          "change": 0
-        },
-        {
-          "name_kn": "ಕೋಕಾ",
-          "name_en": "Coca",
-          "min": 15679,
-          "max": 23699,
-          "modal": 21299,
-          "change": 0
-        },
-        {
-          "name_kn": "ಹೊಸ ಚಾಲಿ",
-          "name_en": "Hosa Chali",
-          "min": 26699,
-          "max": 29199,
-          "modal": 28299,
-          "change": 0
-        },
-        {
-          "name_kn": "ಕೆಂಪು ಗೋಟು",
-          "name_en": "Kempugotu",
-          "min": 22999,
-          "max": 28199,
-          "modal": 25869,
-          "change": 0
-        },
-        {
-          "name_kn": "ರಾಶಿ",
-          "name_en": "Rashi",
-          "min": 33569,
-          "max": 41769,
-          "modal": 40189,
-          "change": 0
-        },
-        {
-          "name_kn": "ತಟ್ಟಿ ಬೆಟ್ಟೆ",
-          "name_en": "Tattibettee",
-          "min": 24699,
-          "max": 36300,
-          "modal": 29399,
-          "change": 0
+          "min": 13000,
+          "max": 37254,
+          "modal": 26200,
+          "change": -600
         }
       ]
     },
@@ -855,7 +670,7 @@
       "district_en": "Dakshina Kannada",
       "lat": 12.5644,
       "lng": 75.3877,
-      "market_date": "2026-12-19",
+      "market_date": "2026-12-21",
       "varieties": [
         {
           "name_kn": "ಕೋಕಾ",
@@ -863,6 +678,27 @@
           "min": 18000,
           "max": 30000,
           "modal": 27000,
+          "change": 0
+        }
+      ]
+    },
+    {
+      "id": "krama-tiptur",
+      "source": "KRAMA",
+      "name_kn": "ತಿಪಟೂರು APMC",
+      "name_en": "Tiptur APMC",
+      "district_kn": "ತುಮಕೂರು",
+      "district_en": "Tumakuru",
+      "lat": 13.2563,
+      "lng": 76.4777,
+      "market_date": "2026-12-19",
+      "varieties": [
+        {
+          "name_kn": "ರಾಶಿ",
+          "name_en": "Rashi",
+          "min": 42253,
+          "max": 42740,
+          "modal": 42253,
           "change": 0
         }
       ]
@@ -876,145 +712,39 @@
       "district_en": "Shivamogga",
       "lat": 13.6884,
       "lng": 75.2454,
-      "market_date": "2026-12-19",
+      "market_date": "2026-12-21",
       "varieties": [
         {
-          "name_kn": "ಬೆಟ್ಟೆ",
-          "name_en": "Bette",
-          "min": 42099,
-          "max": 54910,
-          "modal": 50011,
-          "change": 0
-        },
-        {
-          "name_kn": "ಇಡಿ",
-          "name_en": "EDI",
-          "min": 40199,
-          "max": 45211,
-          "modal": 43899,
+          "name_kn": "ಚೂರು",
+          "name_en": "Churu",
+          "min": 22200,
+          "max": 28700,
+          "modal": 24000,
           "change": 0
         },
         {
           "name_kn": "ಗೊರಬಲು",
           "name_en": "Gorabalu",
-          "min": 25299,
-          "max": 30909,
-          "modal": 28599,
+          "min": 27200,
+          "max": 36462,
+          "modal": 34736,
+          "change": 6137
+        },
+        {
+          "name_kn": "ಇತರೆ",
+          "name_en": "Other",
+          "min": 26300,
+          "max": 26300,
+          "modal": 26300,
           "change": 0
         },
         {
           "name_kn": "ರಾಶಿ",
           "name_en": "Rashi",
-          "min": 38699,
-          "max": 45219,
-          "modal": 44011,
-          "change": 0
-        },
-        {
-          "name_kn": "ಸರಕು",
-          "name_en": "Saraku",
-          "min": 55700,
-          "max": 80199,
-          "modal": 77309,
-          "change": 0
-        }
-      ]
-    },
-    {
-      "id": "krama-turuvekere",
-      "source": "KRAMA",
-      "name_kn": "ತುರುವೇಕೆರೆ APMC",
-      "name_en": "Turuvekere APMC",
-      "district_kn": "ತುಮಕೂರು",
-      "district_en": "Tumakuru",
-      "lat": 13.1623,
-      "lng": 76.6673,
-      "market_date": "2026-12-18",
-      "varieties": [
-        {
-          "name_kn": "ಚಾಲಿ",
-          "name_en": "Chali",
-          "min": 25000,
-          "max": 25000,
-          "modal": 25000,
-          "change": 0
-        }
-      ]
-    },
-    {
-      "id": "krama-yellapura",
-      "source": "KRAMA",
-      "name_kn": "ಯಲ್ಲಾಪುರ APMC",
-      "name_en": "Yellapura APMC",
-      "district_kn": "ಉತ್ತರ ಕನ್ನಡ",
-      "district_en": "Uttara Kannada",
-      "lat": 14.9625,
-      "lng": 74.7099,
-      "market_date": "2026-12-18",
-      "varieties": [
-        {
-          "name_kn": "ಅಪಿ",
-          "name_en": "Api",
-          "min": 46179,
-          "max": 46179,
-          "modal": 46179,
-          "change": 0
-        },
-        {
-          "name_kn": "ಬಿಳೆ ಗೋಟು",
-          "name_en": "Bilegotu",
-          "min": 12900,
-          "max": 30899,
-          "modal": 25899,
-          "change": 0
-        },
-        {
-          "name_kn": "ಚಾಲಿ",
-          "name_en": "Chali",
-          "min": 30899,
-          "max": 40666,
-          "modal": 38869,
-          "change": 0
-        },
-        {
-          "name_kn": "ಕೋಕಾ",
-          "name_en": "Coca",
-          "min": 11600,
-          "max": 29066,
-          "modal": 21402,
-          "change": 0
-        },
-        {
-          "name_kn": "ಹೊಸ ಚಾಲಿ",
-          "name_en": "Hosa Chali",
-          "min": 28899,
-          "max": 35099,
-          "modal": 31299,
-          "change": 0
-        },
-        {
-          "name_kn": "ಕೆಂಪು ಗೋಟು",
-          "name_en": "Kempugotu",
-          "min": 13909,
-          "max": 30701,
-          "modal": 26869,
-          "change": 0
-        },
-        {
-          "name_kn": "ರಾಶಿ",
-          "name_en": "Rashi",
-          "min": 40199,
-          "max": 45401,
-          "modal": 43389,
-          "change": 0
-        },
-        {
-          "name_kn": "ತಟ್ಟಿ ಬೆಟ್ಟೆ",
-          "name_en": "Tattibettee",
-          "min": 31899,
-          "max": 40099,
-          "modal": 37000,
-          "change": 0
+          "min": 41385,
+          "max": 44500,
+          "modal": 44500,
+          "change": 489
         }
       ]
     },
@@ -1027,39 +757,23 @@
       "district_en": "Shivamogga",
       "lat": 13.9299,
       "lng": 75.5681,
-      "market_date": "2026-12-18",
+      "market_date": "2026-12-21",
       "varieties": [
-        {
-          "name_kn": "ಹೊಸ ಗೊರಬಲು",
-          "name_en": "Newgbl",
-          "min": 24400,
-          "max": 31168,
-          "modal": 27699,
-          "change": 0
-        },
         {
           "name_kn": "ರಾಶಿ ಇಡಿ",
           "name_en": "Rashi Edi",
-          "min": 32059,
-          "max": 44011,
-          "modal": 41599,
-          "change": 0
+          "min": 33166,
+          "max": 44339,
+          "modal": 41899,
+          "change": 300
         },
         {
-          "name_kn": "ಹಸ",
-          "name_en": "Hasa",
-          "min": 53800,
-          "max": 72400,
-          "modal": 63100,
-          "change": 0
-        },
-        {
-          "name_kn": "ಬೆಟ್ಟೆ",
-          "name_en": "Bette",
-          "min": 52819,
-          "max": 55909,
-          "modal": 54364,
-          "change": 0
+          "name_kn": "ಹೊಸ ಗೊರಬಲು",
+          "name_en": "Newgbl",
+          "min": 26799,
+          "max": 30568,
+          "modal": 28099,
+          "change": 400
         }
       ]
     },
@@ -1072,39 +786,39 @@
       "district_en": "Shivamogga",
       "lat": 14.167,
       "lng": 75.0403,
-      "market_date": "2026-12-17",
+      "market_date": "2026-12-21",
       "varieties": [
         {
           "name_kn": "ರಾಶಿ ಇಡಿ",
           "name_en": "Rashi Edi",
-          "min": 40199,
-          "max": 43313,
-          "modal": 42308,
-          "change": 0
+          "min": 40899,
+          "max": 42910,
+          "modal": 42033,
+          "change": -275
         },
         {
           "name_kn": "ಚಾಲಿ",
           "name_en": "Chali",
-          "min": 26299,
-          "max": 36300,
-          "modal": 32018,
-          "change": 0
-        },
-        {
-          "name_kn": "ಹೊಸ ರಾಶಿ ಇಡಿ",
-          "name_en": "Newrashiedi",
-          "min": 41499,
-          "max": 43313,
-          "modal": 42391,
-          "change": 0
+          "min": 23866,
+          "max": 36019,
+          "modal": 32407,
+          "change": 389
         },
         {
           "name_kn": "ಸಿಪ್ಪೆ ಗೋಟು",
           "name_en": "Sippe Gotu",
-          "min": 13099,
-          "max": 17399,
-          "modal": 15126,
-          "change": 0
+          "min": 14469,
+          "max": 17600,
+          "modal": 13910,
+          "change": -1216
+        },
+        {
+          "name_kn": "ಹೊಸ ರಾಶಿ ಇಡಿ",
+          "name_en": "Newrashiedi",
+          "min": 38166,
+          "max": 43049,
+          "modal": 42167,
+          "change": -224
         }
       ]
     },
@@ -1207,15 +921,15 @@
       "district_en": "Chikkamagaluru",
       "lat": 13.599,
       "lng": 75.9739,
-      "market_date": "2026-12-17",
+      "market_date": "2026-12-21",
       "varieties": [
         {
           "name_kn": "ಹೊಸ ರಾಶಿ ಇಡಿ",
           "name_en": "Newrashiedi",
-          "min": 35199,
-          "max": 43899,
-          "modal": 40161,
-          "change": 0
+          "min": 35299,
+          "max": 43011,
+          "modal": 39390,
+          "change": -771
         }
       ]
     },
